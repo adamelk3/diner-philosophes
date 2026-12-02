@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dîner des philosophes</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav id="menu">
+  <div class="marque">Dîner des philosophes</div>
+  <a href="#services" data-page="services">Services <span class="compte" data-partie="*"></span></a>
+  <div class="groupe">Parties</div>
+  <a href="#p1" data-page="p1">1 · Philosophes gâtés <span class="compte" data-partie="1"></span></a>
+  <a href="#p2" data-page="p2">2 · Superviseur naïf <span class="compte" data-partie="2"></span></a>
+  <a href="#p31" data-page="p31">3.1 · Sans verrou <span class="compte" data-partie="3.1 / 3.2"></span></a>
+  <a href="#p32" data-page="p32">3.2 · Avec verrou <span class="compte" data-partie="3.1 / 3.2"></span></a>
+  <a href="#p33" data-page="p33">3.3 · Jetons <span class="compte" data-partie="3.3"></span></a>
+  <a href="#p4" data-page="p4">4 · Tests</a>
+  <a href="#p5" data-page="p5">5 · Master-Worker <span class="compte" data-partie="5"></span></a>
+</nav>
+<main>
+  <header><h1 id="titre"></h1><span id="statut"></span><button id="b-partie" hidden></button></header>
+  <div id="contenu"></div>
+</main>
+<div id="infobulle"></div>
+<script src="app.js"></script>
+</body>
+</html>

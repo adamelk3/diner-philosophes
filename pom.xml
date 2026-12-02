@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-starter-parent</artifactId>
+        <version>3.3.5</version>
+        <relativePath/>
+    </parent>
+    <groupId>fr.philo</groupId>
+    <artifactId>diner-philosophes</artifactId>
+    <version>1.0.0</version>
+    <packaging>pom</packaging>
+
+    <properties>
+        <java.version>21</java.version>
+    </properties>
+
+    <modules>
+        <module>commun</module>
+        <module>partie1-philosophes-gates/monitor-service</module>
+        <module>partie1-philosophes-gates/philosopher-service</module>
+        <module>partie2-superviseur-naif/supervisor-service</module>
+        <module>partie2-superviseur-naif/philosopher-service</module>
+        <module>partie3-section-critique/3.1-3.2-verrou/supervisor-service</module>
+        <module>partie3-section-critique/3.1-3.2-verrou/philosopher-service</module>
+        <module>partie3-section-critique/3.3-jetons/philosopher-token-service</module>
+        <module>partie4-tests</module>
+        <module>partie5-master-worker/worker-service</module>
+        <module>partie5-master-worker/master-service</module>
+        <module>tableau-de-bord</module>
+    </modules>
+</project>
